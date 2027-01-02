@@ -21,6 +21,14 @@ public class Idea {
 
     protected Idea() {}
 
+    public Idea(UUID tenantId, UUID userId, String title, String description) {
+        this.tenantId = tenantId;
+        this.userId = userId;
+        this.title = title;
+        this.description = description;
+        this.createdAt = Instant.now();
+    }
+
     public UUID getId() { return id; }
     public String getTitle() { return title; }
     public String getDescription() { return description; }
